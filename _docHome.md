@@ -76,7 +76,7 @@ TiDB Cloud 是全托管的数据库即服务 (Database-as-a-Service, DBaaS) 产�
 
 <DocHomeCardContainer>
 
-<DocHomeCard href="https://docs.pingcap.com/zh/tidb/stable/dev-guide-overview" icon="doc8" label="开发者手册">
+<DocHomeCard href="https://docs.pingcap.com/zh/tidb/stable/dev-guide-tidb-crud-sql" icon="doc8" label="开发者手册">
 
 使用 TiDB 快速构建一个应用
 
